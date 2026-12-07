@@ -1,0 +1,5 @@
+# Служебные файлы не попадают в репозиторий
+.DS_Store
+Thumbs.db
+node_modules/
+*.zip

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЭкоПрофиДом — дома из СИП-панелей под ключ</title>
+<meta name="description" content="Строим тёплые дома из СИП-панелей под ключ в Москве и области от 2,4 млн ₽. Фиксируем цену в договоре, срок 2–4 недели. Работаем с ипотекой и маткапиталом.">
+<meta name="theme-color" content="#1f3a56">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232c5f3a'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%D0%AD%D0%9F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <div class="brand">
+      <div class="logo">ЭП</div>
+      <div class="brand-name">ЭкоПрофиДом<small>дома из СИП-панелей под ключ</small></div>
+    </div>
+    <nav>
+      <a href="#advantages">Преимущества</a>
+      <a href="#complect">Комплектации</a>
+      <a href="#catalog">Проекты</a>
+      <a href="#calc">Расчёт</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="phone">
+      <b>8 (800) 500-17-21</b>
+      <span>ежедневно 9:00–20:00</span>
+    </div>
+    <button class="burger" onclick="toggleMobileMenu()" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-overlay" id="mm-overlay" onclick="closeMobileMenu()"></div>
+<nav class="mobile-menu" id="mm-menu">
+  <div class="mm-head">
+    <span class="mm-title">Меню</span>
+    <button class="mm-close" onclick="closeMobileMenu()" aria-label="Закрыть меню">&times;</button>
+  </div>
+  <div class="mm-links">
+    <a href="#advantages" onclick="closeMobileMenu()">Преимущества</a>
+    <a href="#complect" onclick="closeMobileMenu()">Комплектации</a>
+    <a href="#catalog" onclick="closeMobileMenu()">Проекты</a>
+    <a href="#calc" onclick="closeMobileMenu()">Расчёт</a>
+    <a href="#about" onclick="closeMobileMenu()">О нас</a>
+    <a href="#contacts" onclick="closeMobileMenu()">Контакты</a>
+    <a class="mm-phone" href="tel:88005001721">8 (800) 500-17-21</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg" id="hero-bg">
+    <img class="active" src="img/barn27/01.jpg" alt="Дом из СИП-панелей БАРН-27">
+    <img src="img/soleo/01.webp" alt="Дом из СИП-панелей Солео">
+    <img src="img/urban/01.jpg" alt="Дом из СИП-панелей Урбан">
+    <img src="img/semeiny70/01.jpg" alt="Дом из СИП-панелей Семейный">
+    <img src="img/barnhouse/01.webp" alt="Дом из СИП-панелей Барнхаус">
+    <img src="img/obraztsovo/01.jpg" alt="Дом из СИП-панелей Образцово">
+    <img src="img/abramovit/01.jpg" alt="Дом из СИП-панелей Абрамовит">
+    <img src="img/komfort96/01.jpg" alt="Дом из СИП-панелей Комфорт">
+    <img src="img/mansard128/01.jpg" alt="Дом из СИП-панелей Мансардный">
+  </div>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <div>
+      <h1>Тёплый дом из СИП-панелей<br>под ключ от 2,4 млн ₽</h1>
+      <p>Проектируем, производим панели и строим за 2–4 недели. Фиксируем цену в договоре — без скрытых платежей. Работаем с ипотекой, маткапиталом и эскроу-счетами.</p>
+      <div class="stats">
+        <div class="stat"><b>15+</b><small>лет опыта</small></div>
+        <div class="stat"><b>4000+</b><small>построенных домов</small></div>
+        <div class="stat"><b>3 года</b><small>гарантии на каркас</small></div>
+        <div class="stat"><b>4.7★</b><small>оценка клиентов</small></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Что входит в «под ключ»</h3>
+      <ul>
+        <li>Свайно-винтовой фундамент / УШП</li>
+        <li>Домокомплект из СИП-панелей 174 мм</li>
+        <li>Кровля, окна, входная и межкомнатные двери</li>
+        <li>Фасад и водостоки</li>
+        <li>Черновая/чистовая отделка и коммуникации</li>
+        <li>Доставка и проживание бригады — в цене</li>
+      </ul>
+      <br>
+      <a class="btn green" href="#calc">Рассчитать стоимость →</a>
+    </div>
+  </div>
+</section>
+
+<section id="advantages">
+  <div class="wrap">
+    <div class="center">
+      <h2>Почему СИП-панели</h2>
+      <p class="sub">Энергоэффективно, быстро и надёжно — технология для круглогодичного проживания.</p>
+    </div>
+    <div class="adv-grid">
+      <div class="adv"><div class="ico">🔥</div><h3>Экономия на отоплении</h3><p>Стена-«термос» без пустот держит тепло зимой, счёт за отопление на 30–40% ниже каменного дома.</p></div>
+      <div class="adv"><div class="ico">⚡</div><h3>Сроки 2–4 недели</h3><p>Без усадки и мокрых процессов — дом собирается из заводских панелей без тяжёлой техники.</p></div>
+      <div class="adv"><div class="ico">🏭</div><h3>Собственное производство</h3><p>Производим СИП-панели сами, контроль качества на каждом этапе, без посредников и переплат.</p></div>
+      <div class="adv"><div class="ico">🛡️</div><h3>Гарантия до 15 лет</h3><p>Фиксируем стоимость и сроки в договоре, работаем по этапам с приёмкой.</p></div>
+      <div class="adv"><div class="ico">🏦</div><h3>Ипотека и маткапитал</h3><p>Сопровождаем документы, работаем с госпрограммами и сельской ипотекой.</p></div>
+      <div class="adv"><div class="ico">🌲</div><h3>Экологичность</h3><p>Материалы разрешены для жилья, готовы к круглогодичному проживанию.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="complect" style="background:var(--gray);">
+  <div class="wrap">
+    <div class="center">
+      <h2>Комплектации</h2>
+      <p class="sub">Три точки останова — от тёплого контура до дома, готового под чистовую отделку.</p>
+    </div>
+    <div class="comp-grid" id="comp-grid"></div>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="wrap">
+    <div class="center">
+      <h2>Каталог проектов</h2>
+      <p class="sub">Типовые решения разного метража и бюджета. Нажмите «Что входит» в карточке, чтобы увидеть комплектацию.</p>
+    </div>
+    <div class="cat-filters" id="cat-filters"></div>
+    <div class="cat-grid" id="cat-grid"></div>
+  </div>
+</section>
+
+<section id="calc" class="calc">
+  <div class="wrap calc-in">
+    <div>
+      <h2>Рассчитать свой дом</h2>
+      <p class="sub">Заполните форму — пришлём подробную смету по вашим параметрам. Это бесплатно и ни к чему не обязывает.</p>
+      <ul class="inc-list" style="margin-top:14px;">
+        <li>Построчный расчёт с фиксацией цены в договоре</li>
+        <li>Подбор комплектации под бюджет</li>
+        <li>Помощь с ипотекой и маткапиталом</li>
+        <li>Запись на экскурсию по строящимся объектам</li>
+      </ul>
+    </div>
+    <div>
+      <form id="calc-form" novalidate>
+        <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" name="name" type="text" required placeholder="Иван"></div>
+        <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" required placeholder="+7 (___) ___-__-__"></div>
+        <div class="field"><label for="f-area">Желаемая площадь, м²</label><input id="f-area" name="area" type="number" placeholder="100"></div>
+        <div class="field"><label for="f-kit">Комплектация</label>
+          <select id="f-kit" name="kit"><option>Тёплый контур</option><option>Внешняя отделка</option><option>WhiteBox + коммуникации</option><option>Нужна консультация</option></select>
+        </div>
+        <div class="field"><label for="f-comment">Комментарий</label><textarea id="f-comment" name="comment" placeholder="Пожелания, свой проект, регион…"></textarea></div>
+        <button type="submit" class="btn green" style="width:100%;">Отправить заявку</button>
+        <p id="calc-status" class="calc-status"></p>
+        <p class="note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <h2>Отзывы клиентов</h2>
+      <p class="sub">Вымышленные отзывы для демо-сайта концепта компании.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>Построили дом 96 м² за месяц. Цена в договоре не изменилась, зимой очень тепло, счёт за отопление приятно удивил.</p><div class="who">Алексей, МО</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>Брали тёплый контур, отделку делали сами. Дом собрался без трещин и усадки — через неделю уже ставили двери.</p><div class="who">Марина, Калуга</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>Помогли с ипотекой и маткапиталом, провели по этапам. Приезжали на объект по графику, все работы — по чертежам.</p><div class="who">Сергей, Подольск</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-in">
+    <div>
+      <h2>О нас</h2>
+      <p class="sub">Мастерская, которая делает СИП-дома целиком — от чертежа до чистовой отделки.</p>
+      <p>«ЭкоПрофиДом» — семейное производство в Московской области. Сами собираем домокомплекты из СИП-панелей 174 мм, сами строим и сами отвечаем за результат. За плечами больше 4 000 построенных домов и цех площадью 2 400 м² в Ногинске.</p>
+      <p>Работаем прозрачно: фиксируем цену в договоре, ведём объект по этапам с приёмкой и не прячем технологию под общей фразой «под ключ». Если приедете на объект — увидите, как кладём панели и чем утепляем узлы, до того как зашьём их отделкой.</p>
+      <p>В штате три прораба, монтажные бригады без субподряда и отдел, который сопровождает ипотеку, маткапитал и документы на сельскую ипотеку. Средний срок сборки коробки — 18 рабочих дней.</p>
+    </div>
+    <div class="about-facts">
+      <div class="fact"><b>4000+</b><span>домов построено с 2009 года</span></div>
+      <div class="fact"><b>18 дней</b><span>средний срок сборки коробки</span></div>
+      <div class="fact"><b>2400 м²</b><span>площадь производства в Ногинске</span></div>
+      <div class="fact"><b>3 прораба</b><span>свои бригады, без субподряда</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" class="contacts">
+  <div class="wrap contacts-in">
+    <div>
+      <h2>Контакты</h2>
+      <p class="sub">Офис и производство — две точки. Запись на объект — по телефону, приём заявок на почте.</p>
+      <p><strong>Офис продаж</strong><br>Москва, ул. Строительная, 12, офис 203 — ежедневно с 9:00 до 20:00</p>
+      <p><strong>Производство</strong><br>Московская обл., г. Ногинск, Промышленная ул., 31 — понедельник–пятница с 8:00 до 18:00</p>
+      <p><strong>Телефон</strong><br><a href="tel:88005001721">8 (800) 500-17-21</a> — бесплатно по России</p>
+      <p><strong>Почта</strong><br><a href="mailto:info@ecoprofidom.ru">info@ecoprofidom.ru</a></p>
+      <p class="contacts-note">Смету и чертежи высылаем в день обращения. Доступ к строящимся объектам — по записи.</p>
+    </div>
+    <div class="contacts-map">
+      <h3>Как добраться</h3>
+      <p>До офиса: от метро «Авиамоторная» 10 минут пешком, вход со двора, третий подъезд.</p>
+      <p>До производства: съезд с М-7 «Волга» на Ногинск, далее 2 км по Промышленной улице, проходная с надписью «ЭкоПрофиДом».</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>ЭкоПрофиДом</h4>
+        <p>Проектирование, производство СИП-панелей и строительство домов под ключ.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>8 (800) 500-17-21<br>info@ecoprofidom.ru<br>Москва, ул. Строительная, 12</p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <p><a href="#advantages">Преимущества</a> · <a href="#complect">Комплектации</a><br><a href="#catalog">Проекты</a> · <a href="#calc">Расчёт</a><br><a href="#about">О нас</a> · <a href="#contacts">Контакты</a></p>
+      </div>
+    </div>
+    <div class="discl">
+      Демо-сайт вымышленной компании «ЭкоПрофиДом». Все проекты, цены и характеристики взяты из открытых каталогов российских производителей СИП-домов (Строим Вместе, Hotwell, ЭнСтрой, House Box, Арт Строй Дизайн, СИП Коттедж, БАСКО и др.) и объединены для концепта. Отзывы вымышлены. Сайт не является публичной офертой.
+    </div>
+  </div>
+</footer>
+
+<!-- Модальное окно "Что входит" -->
+<div class="modal-overlay" id="inc-modal" onclick="if(event.target===this)closeInc()">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <h3 id="inc-title">Что входит</h3>
+      <button class="modal-close" onclick="closeInc()" aria-label="Закрыть">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="pr-price" id="inc-price"></div>
+      <h4>Комплектация</h4>
+      <ul class="inc-list" id="inc-items"></ul>
+      <a class="btn" href="#calc" onclick="closeInc()">Рассчитать этот дом</a>
+    </div>
+  </div>
+</div>
+
+<!-- Модальное окно-слайдшоу галереи проекта -->
+<div class="gal-overlay" id="gal-modal" onclick="if(event.target===this)closeGallery()">
+  <div class="gal-stage">
+    <button class="gal-close" onclick="closeGallery()" aria-label="Закрыть">&times;</button>
+    <button class="gal-arrow gal-prev" onclick="galleryMove(-1)" aria-label="Назад">&#8249;</button>
+    <img id="gal-img" alt="Фото проекта">
+    <button class="gal-arrow gal-next" onclick="galleryMove(1)" aria-label="Вперёд">&#8250;</button>
+  </div>
+  <div class="gal-title" id="gal-title"></div>
+  <div class="gal-count" id="gal-count"></div>
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
